@@ -1,0 +1,30 @@
+# Vivado generated
+*.runs/
+*.cache/
+*.hbs/
+*.sim/
+*.ip_user_files/
+*.gen/
+*.hw/
+*.xpr.bak
+*.jou
+*.log
+*.dcp
+*.bit
+*.ltx
+
+# Vitis generated
+/build
+/export
+*.o
+*.d
+/logs
+*.lock
+*.bin
+*.pdi
+.vitisWorkspace.json
+_ide/logs
+_ide/.wsdata
+
+# Keep .xsa for teammates
+# *.xsa
